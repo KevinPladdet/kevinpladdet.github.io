@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <link rel="stylesheet" href="style/stylesheet.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-iYQeCzEYFbKjA/T2uDLTpkwGzCiq6soy8tYaI1GyVh/UjpbCx/TYkiZhlZB6+fzT" crossorigin="anonymous">
+</head>
+
+<body class="bodyTwo">
+
+  <div class="topnav">
+    <div class="nav-left">
+      <a href="index.html">Home</a>
+      <a href="skills.html">Skills</a>
+      <a class="active" href="featured.html">All Projects</a>
+    </div>
+
+    <div class="nav-right">
+      <a href="https://github.com/KevinPladdet" target="_blank" rel="noopener noreferrer">
+          <img src="img/GitHub_Logo2.png" alt="GitHub">
+      </a>
+      <a href="https://www.linkedin.com/in/kevin-pladdet/" target="_blank" rel="noopener noreferrer">
+          <img src="img/LinkedIn_Logo2.png" alt="LinkedIn">
+      </a>
+      <a href="https://cinderdev.itch.io/" target="_blank" rel="noopener noreferrer">
+          <img src="img/Itch_Logo2.png" alt="Itch.io">
+      </a>
+    </div>
+  </div>
+
+  <br></br>
+
+  <div class="row"></div>
+    <div id="videoResize" class="container">
+      <div class="row">
+        <div class="col image-border p-0">
+          <div class="ratio ratio-16x9">
+            <iframe src="https://www.youtube.com/embed/toZuERHRj6I" title="Hornet Engine Showcase" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+    &nbsp;
+    <div id="textResize" class="container">
+      <div class="row">
+        <div class="col p-0">
+          <div class="col textWithoutCenter">
+            <h3> <span style="font-weight:normal">
+                <b>Hornet</b>
+                <br></br>
+                Hornet is a custom 3D game engine made from scratch to gain more experience with engine programming.
+                The majority of my game development is with Unity, so my primary goal is to make Hornet feel and look just like Unity's interface, workflow and architecture.
+                <br></br>
+                <b>Game as Executable</b> <br>
+                Games created by Hornet are an executable that use Hornet as a library.
+                The engine (Hornet) provides all the systems needed for functionalities such as rendering, inputs, etc.
+                This means that the Game knows nothing about the engine, but is still able to use all the functionalities.
+                <br></br>
+                <b>Features</b> <br>
+                <ul>
+                  <li><code>Compatible on both Windows and PS5</code></li>
+                  <li><code>Built-in ImGui Editor with Docking Support</code>
+                    <ul>
+                      <li>ImGui Windows: Debug, Hierarchy, Inspector, Project, Scene</li>
+                      <li>Editor Camera (can move and look around with WASD and Mouse)</li>
+                      <li>Pause & Play buttons + Forward Step button (1 tick forwards per press)</li>
+                      <li>ImGuizmo Intergration</li>
+                    </ul>
+                  </li>
+                  <li><code>Entity Component System (ECS)</code>
+                    <ul>
+                      <li>ECS with ENTT to create entities & components</li>
+                      <li>Transform, Mesh Renderer, Camera, Directional Light</li>
+                    </ul>
+                  </li>
+                  <li><code>glTF Model Loading &amp; Textures</code>
+                    <ul>
+                      <li>Loading for .gltf and .glb models</li>
+                      <li>Support for TEXCOORDS_0 & COLORS_0</li>
+                      <li>Texture loading using stb_image.h</li>
+                      <li>Materials to dynamically change color of meshes</li>
+                    </ul>
+                  </li>
+                  <li><code>Resource Manager</code></li>
+                    <ul>
+                      <li>Project ImGui::Window keeps track of existing Models & Textures (fileName, filePath, meshID, textureID)</li>
+                      <li>Resources have reference counting and caching to prevent duplicate asset loading</li>
+                    </ul>
+                  <li><code>Reflection</code>
+                    <ul>
+                      <li>All components are drawn in Inspector ImGui::Window through Reflection</li>
+                    </ul>
+                  </li>
+                  <li><code>Serialization & Deserialization to .json file</code>
+                    <ul>
+                      <li>Scenes can be saved and loaded from .json files and works with all components</li>
+                    </ul>
+                  </li>
+                  <li><code>Survivors demo game (made with Hornet)</code>
+                    <ul>
+                      <li>Player movement (WASD and controller)</li>
+                      <li>Player shoots bullets in movement direction</li>
+                      <li>Enemies spawn around player</li>
+                      <li>Bullets can kill enemies upon AABB collision</li>
+                    </ul>
+                  </li>
+                </ul>
+                <br>
+                <b>Other Information</b>
+                <br></br>
+                Due to a PlayStation 5 non-disclosure argument (NDA), the source code and GitHub repository for Hornet are private</span>
+                <br></br>
+                Click <a href="https://imgur.com/a/SrOyPfw" target="_blank" rel="noopener noreferrer"><i>here</i></a> to view the Trello</span>
+                <br></br>
+                Click <a href="https://jumpshare.com/share/dYsyYWMWfAC5dHT8pm6Y" target="_blank" rel="noopener noreferrer"><i>here</i></a> to check out the design document</span>
+                <br></br>
+                Click <a href="https://www.mediafire.com/file/da3ef4og6u86y56/HornetEngine_v1.04.zip/file" target="_blank" rel="noopener noreferrer"><i>here</i></a> to download Hornet (contains Survivor game demo)</span>
+                <br>
+                <i>Contains README.txt for install instructions and controls</i>
+            </h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  <br></br>
+</body>
+<script src="script/main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-u1OknCvxWvY5kfmNBILK2hRnQC3Pr17a+RTT6rIHI7NnikvbZlHgTPOOmMi466C8" crossorigin="anonymous"></script>
+
+</html>

@@ -51,11 +51,16 @@ b
   top: 0;
   width: 100%;
   z-index: 9999;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
 }
-  
+
 .topnav a 
 {
-  float: left;
+  display: flex;
+  align-items: center;
   color: #f2f2f2;
   text-align: center;
   padding: 30px 16px;
@@ -73,6 +78,25 @@ b
 {
   background-color: #434343;
   color: #1be09f;
+}
+
+.nav-left,
+.nav-right
+{
+  display: flex;
+  align-items: stretch;
+}
+ 
+.nav-right img
+{
+  height: 32px;
+  width: auto;
+  object-fit: contain;
+  transform: scale(1.5);
+}
+
+ul ul {
+  font-size: calc(1em - 8px);
 }
 
 .slideThree 
@@ -386,6 +410,15 @@ border: solid #262626 3px;
     font-size: 16px;
   }
 
+  .nav-left img,
+  .nav-right img
+  {
+    height: 20px;
+    width: auto;
+    object-fit: contain;
+    transform: scale(1.5);
+  }
+
   .btnFour
   {
     margin: auto !important;
@@ -452,6 +485,15 @@ border: solid #262626 3px;
   .topnav a
   {
     padding: 30px 9.5px;
+  }
+
+  .nav-left img,
+  .nav-right img
+  {
+    height: 16px;
+    width: auto;
+    object-fit: contain;
+    transform: scale(2.0);
   }
 
   .positioningLeft
